@@ -1,0 +1,2 @@
+# Требуется Python 3.8 или выше
+python-telegram-bot==20.7
